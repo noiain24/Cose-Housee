@@ -1,0 +1,7 @@
+{
+  "name": "Cose House",
+  "description": "แอปสั่งอาหารออนไลน์ สั่งง่าย จ่ายสะดวก อร่อยได้ทุกที่",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
